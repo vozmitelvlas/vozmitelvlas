@@ -1,8 +1,6 @@
 ## Hey I'm Vlas – Frontend Software Engineer
 
-Frontend Software Engineer
-
-⚛️ Frontend Developer focused on JavaScript and React.
+⚛️ Frontend Developer focused on React
 
 🎓 Bachelor's Degree in ETU «LETI»
 
