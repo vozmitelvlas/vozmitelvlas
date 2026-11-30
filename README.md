@@ -2,8 +2,10 @@
 
 Frontend Software Engineer
 
-✍️ Prepared about 10 students for programming exams
+⚛️ Frontend Developer focused on JavaScript and React.
 
 🎓 Bachelor's Degree in ETU «LETI»
 
 💻 Frontend Development [Result University](https://result-ai.tech/)
+
+✍️ Sharing knowledge and helping others grow as developers
